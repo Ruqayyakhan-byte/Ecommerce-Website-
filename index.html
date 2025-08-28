@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Pizza House - Authentic Pakistani Flavors</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span class="logo-text">Desi <span class="highlight">Pizza House</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#" class="nav-link cart-link" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="dancing-text">Authentic</span>
+                <span class="main-title">Desi Pizza House</span>
+                <span class="subtitle">Where Pakistan meets Pizza!</span>
+            </h1>
+            <p class="hero-description">
+                Experience the perfect blend of Italian tradition and Pakistani flavors. 
+                From Chicken Karahi Pizza to Biryani Supreme - taste the difference!
+            </p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-primary">Order Now</a>
+                <a href="#about" class="btn-secondary">Our Story</a>
+            </div>
+        </div>
+        
+        <!-- Floating Pizza Elements -->
+        <div class="floating-elements">
+            <div class="floating-pizza pizza1">🍕</div>
+            <div class="floating-pizza pizza2">🍕</div>
+            <div class="floating-pizza pizza3">🍕</div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="highlight">Desi Menu</span></h2>
+                <p class="section-description">Handcrafted with love, seasoned with Pakistani spices</p>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All Items</button>
+                <button class="category-btn" data-category="desi-special">Desi Special</button>
+                <button class="category-btn" data-category="classic">Classic Pizzas</button>
+                <button class="category-btn" data-category="deals">Special Deals</button>
+                <button class="category-btn" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class=" about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Our <span class="highlight">Story</span></h2>
+                    <p>Founded in the heart of Rawalpindi, Desi Pizza House was born from a simple idea: What if we could bring the rich, aromatic flavors of Pakistani cuisine to the beloved pizza?</p>
+                    <p>Our chefs carefully craft each pizza with locally sourced ingredients, traditional Pakistani spices, and authentic recipes passed down through generations. From our signature Chicken Karahi Pizza to the crowd-favorite Biryani Supreme, every bite tells a story of our heritage.</p>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-text">Happy Customers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-text">Unique Flavors</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3</span>
+                            <span class="stat-text">Locations</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-utensils"></i>
+                        <p>Traditional Pakistani Kitchen</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Committee Chowk, Rawalpindi<br>Punjab, Pakistan</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+92-300-1234567<br>+92-51-1234567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Sun: 11:00 AM - 12:00 AM<br>Friday: 2:00 PM - 12:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-form">
+                    <h3>Place Your Order</h3>
+                    <form id="orderForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="tel" placeholder="Phone Number" required>
+                        <textarea placeholder="Special Instructions (Optional)" rows="3"></textarea>
+                        <select required>
+                            <option value="">Select Delivery Area</option>
+                            <option value="committee-chowk">Committee Chowk</option>
+                            <option value="saddar">Saddar</option>
+                            <option value="commercial-market">Commercial Market</option>
+                            <option value="cantt">Cantt Area</option>
+                        </select>
+                        <button type="submit" class="btn-order">
+                            <i class="fas fa-motorcycle"></i>
+                            Place Order
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-cart" onclick="toggleCart()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be populated by JavaScript -->
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <strong>Total: Rs. <span id="cartTotal">0</span></strong>
+            </div>
+            <button class="btn-checkout" onclick="proceedToCheckout()">
+                <i class="fas fa-credit-card"></i>
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- Scripts -->
+    <script src="menu-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
